@@ -1,0 +1,16 @@
+Module 6: Analytics & Reports
+
+This module includes:
+- Complaint distribution (category-wise)
+- Zone-wise analysis
+- SLA performance tracking
+- Red zone identification
+
+Technologies used:
+- Angular 19
+- Chart.js
+- Spring Boot
+- MySQL
+
+Description:
+This module helps admins analyze complaint data using charts like pie charts, bar charts, and heat maps.
